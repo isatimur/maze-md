@@ -1,6 +1,6 @@
 ---
 name: maze-md
-description: Make printable maze pages with their solutions: worksheets, a puzzle book (one to six mazes per page) and a solutions section, as one HTML file the user prints or saves as PDF. Use when the user wants mazes, a maze worksheet, a maze book for kids, a puzzle page, a heart, star, hexagon or circle maze, or a maze drawn from text art.
+description: "Make printable maze pages with their solutions: worksheets, a puzzle book (one to six mazes per page) and a solutions section, as one HTML file the user prints or saves as PDF. Use when the user wants mazes, a maze worksheet, a maze book for kids, a puzzle page, a heart, star, hexagon or circle maze, or a maze drawn from text art."
 license: MIT
 metadata:
   author: isatimur
