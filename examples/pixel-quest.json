@@ -1,0 +1,75 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/maze-md/main/schema/maze-md.schema.json",
+  "title": "PIXEL QUEST",
+  "subtitle": "Four levels · draw your own in text",
+  "footer": "Each level is a text-art mask · example.com",
+  "theme": "arcade",
+  "paper": "a4",
+  "layout": 2,
+  "solutions": "page",
+  "labels": { "start": "In", "finish": "Out", "solution": "Cheat" },
+  "mazes": [
+    {
+      "shape": "mask",
+      "difficulty": "hard",
+      "seed": 1,
+      "title": "Level 1: the ghost",
+      "mask": [
+        "..######..",
+        ".########.",
+        "##########",
+        "##.####.##",
+        "##########",
+        "##########",
+        "##########",
+        "#.##..##.#"
+      ]
+    },
+    {
+      "shape": "mask",
+      "difficulty": "hard",
+      "seed": 2,
+      "title": "Level 2: the invader",
+      "mask": [
+        "..#.....#..",
+        "..##...##..",
+        "..#######..",
+        ".##.###.##.",
+        "###########",
+        "#.#######.#",
+        "#.##...##.#",
+        "...##.##..."
+      ]
+    },
+    {
+      "shape": "mask",
+      "difficulty": "hard",
+      "seed": 3,
+      "title": "Level 3: the key",
+      "mask": [
+        ".###..........",
+        "#####.........",
+        "S#.##########F",
+        "#####....#.#..",
+        ".###.....#.#.."
+      ]
+    },
+    {
+      "shape": "mask",
+      "difficulty": "hard",
+      "seed": 4,
+      "title": "Level 4: the rocket",
+      "mask": [
+        "....S....",
+        "...###...",
+        "..#####..",
+        "..##.##..",
+        "..#####..",
+        "..#####..",
+        ".#######.",
+        "###.F.###",
+        "##.....##"
+      ]
+    }
+  ]
+}

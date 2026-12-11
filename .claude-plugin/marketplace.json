@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "maze-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Ask for mazes, get printable puzzle pages with their solutions. Install via /plugin marketplace add isatimur/maze-md or npx skills add isatimur/maze-md.",
+  "plugins": [
+    {
+      "name": "maze-md",
+      "source": "./",
+      "description": "maze-md skill: rough notes → JSON → validate → theme previews → one print-ready HTML file.",
+      "homepage": "https://isatimur.github.io/maze-md/",
+      "license": "MIT",
+      "keywords": ["print", "html", "pdf", "agent-skill"]
+    }
+  ]
+}

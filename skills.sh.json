@@ -1,0 +1,10 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "groupings": [
+    {
+      "title": "Maze",
+      "description": "Ask for mazes, get printable puzzle pages with their solutions.",
+      "skills": ["maze-md"]
+    }
+  ]
+}

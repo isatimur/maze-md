@@ -1,0 +1,24 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/maze-md/main/schema/maze-md.schema.json",
+  "title": "متاهات نهاية الأسبوع",
+  "subtitle": "أربع متاهات مع حلولها",
+  "footer": "مكتبة الحي · example.com",
+  "lang": "ar",
+  "theme": "tomato",
+  "paper": "a4",
+  "layout": 4,
+  "solutions": "end",
+  "labels": {
+    "start": "البداية",
+    "finish": "النهاية",
+    "solutions": "الحلول",
+    "easy": "سهل",
+    "medium": "متوسط"
+  },
+  "mazes": [
+    { "shape": "circle", "difficulty": "easy", "seed": 21, "title": "الدائرة" },
+    { "shape": "heart", "difficulty": "easy", "seed": 22, "title": "القلب" },
+    { "shape": "star", "difficulty": "easy", "seed": 23, "title": "النجمة" },
+    { "shape": "hexagon", "difficulty": "easy", "seed": 24, "title": "خلية النحل" }
+  ]
+}

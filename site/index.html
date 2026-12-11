@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maze · Ask for mazes, get printable puzzle pages with their solutions.</title>
+<meta name="description" content="Ask for mazes, get printable puzzle pages with their solutions. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/maze-md/">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Maze">
+<meta property="og:description" content="Ask for mazes, get printable puzzle pages with their solutions.">
+<meta property="og:url" content="https://isatimur.github.io/maze-md/">
+<meta property="og:image" content="https://isatimur.github.io/maze-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Maze: Ask for mazes, get printable puzzle pages with their solutions.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="Maze home">maze</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#themes">Themes</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="https://github.com/isatimur/maze-md">GitHub</a></li>
+        <li><a class="nav-cta" href="#install">Get started</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>maze</h1>
+        <p class="sub">open-source agent skill<br>zero-dependency CLI</p>
+        <p class="lede">Ask for mazes, get printable puzzle pages with their solutions. Every maze has exactly one way through.</p>
+        <div class="cta">
+          <a class="btn" href="#install">Get started</a>
+          <a class="btn btn-quiet" href="https://github.com/isatimur/maze-md">View on GitHub</a>
+        </div>
+      </div>
+      <div class="cards">
+        <a class="card" href="examples/lost-on-purpose-tomato.html"><img src="shots/card-rectangle.png" width="1191" height="1313" alt="A printed page titled Maze Puzzle: a square maze with a start arrow at the top left and a finish arrow at the bottom right"></a>
+        <a class="card" href="examples/lost-on-purpose-tomato.html"><img src="shots/card-circle.png" width="1191" height="1313" alt="A printed page titled Circular Maze: a round maze that starts at the rim and ends in the centre"></a>
+        <a class="card" href="examples/lost-on-purpose-tomato.html"><img src="shots/card-heart.png" width="1191" height="1313" alt="A printed page titled Heart Maze: a maze in the shape of a heart"></a>
+        <a class="card" href="examples/lost-on-purpose-tomato.html"><img src="shots/card-solution.png" width="583" height="657" alt="The solutions page: the square maze with its path drawn in red"></a>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="pitch-title">
+    <div class="wrap">
+      <h2 class="pitch" id="pitch-title">Ask for mazes. Get puzzle pages, <em>and the way out.</em></h2>
+      <ul class="facts">
+        <li><b>Six shapes.</b> Rectangle, circle with rings, hexagon, heart, star, or any shape you draw in text.</li>
+        <li><b>Always solvable.</b> Each maze is checked as a graph: one path, and it never crosses a wall.</li>
+        <li><b>Repeatable.</b> The same seed gives the same maze. Change the seed for a new one.</li>
+        <li><b>Worksheets and books.</b> One to six mazes a page, a cover, and a solutions section.</li>
+        <li><b>Crisp vector walls.</b> Sharp at any size, on A4 or US Letter.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="how" class="band" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">How it works</h2>
+      <blockquote class="ask">&ldquo;Make a rainy-day maze book: eight mazes, easy to hard, with a heart and a star. Add Name and Date lines.&rdquo;</blockquote>
+      <ol class="how">
+        <li><b>Ask your agent</b><p>Say how many mazes, which shapes and how hard. The agent asks only for what is missing.</p></li>
+        <li><b>It writes the JSON</b><p>One small file lists each maze: shape, difficulty, seed. <code>validate</code> checks it.</p></li>
+        <li><b>Print the page</b><p>It renders one HTML file with the puzzles and a solutions section. Print it or save it as PDF.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="themes" aria-labelledby="themes-title">
+    <div class="wrap">
+      <h2 id="themes-title">Five themes</h2>
+      <p class="section-lede">Each theme has its own type, wall weight and colours. Every image is real output from the engine. Open an example to see the page itself.</p>
+      <div class="themes">
+        <figure><a href="examples/weekend-arabic-tomato.html"><img src="shots/tomato.jpg" width="1191" height="1685" loading="lazy" alt="Tomato theme: white page, heavy black walls, round letters, a tomato-red solution"></a><figcaption><b>tomato</b>Heavy walls, round letters. The default.</figcaption></figure>
+        <figure><a href="examples/classroom-worksheet-gazette.html"><img src="shots/gazette.jpg" width="1191" height="1685" loading="lazy" alt="Gazette theme: a newspaper puzzle page with a serif headline and fine walls"></a><figcaption><b>gazette</b>Newspaper serif, fine walls.</figcaption></figure>
+        <figure><a href="examples/rainy-day-book-storybook.html"><img src="shots/storybook.jpg" width="1191" height="1686" loading="lazy" alt="Storybook theme: chunky navy walls and a sunny sticker"></a><figcaption><b>storybook</b>Chunky walls, a sunny sticker.</figcaption></figure>
+        <figure><a href="examples/night-shift-blueprint.html"><img src="shots/blueprint.jpg" width="1191" height="1686" loading="lazy" alt="Blueprint theme: fine white lines on deep blue with a faint grid"></a><figcaption><b>blueprint</b>White lines on drafting blue.</figcaption></figure>
+        <figure><a href="examples/pixel-quest-arcade.html"><img src="shots/arcade.jpg" width="1191" height="1686" loading="lazy" alt="Arcade theme: neon green walls on a near-black screen with pixel letters"></a><figcaption><b>arcade</b>Neon walls, pixel letters.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="examples" class="band" aria-labelledby="examples-title">
+    <div class="wrap">
+      <h2 id="examples-title">Examples</h2>
+      <p class="section-lede">Six sample files in the repository, each with invented names. Render any of them in any theme.</p>
+      <div class="examples">
+        <a href="examples/lost-on-purpose-tomato.html"><img src="shots/ex-lost-on-purpose.jpg" width="1686" height="1191" loading="lazy" alt="A landscape page with a circle maze and a heart maze, and small solutions at the foot"><b>Lost on purpose</b><span>Two mazes a page, solutions at the foot.</span></a>
+        <a href="examples/classroom-worksheet-gazette.html"><img src="shots/ex-classroom-worksheet.jpg" width="1191" height="1686" loading="lazy" alt="A worksheet with Name and Date lines above several mazes"><b>Classroom worksheet</b><span>Write-in lines for Name and Date.</span></a>
+        <a href="examples/rainy-day-book-storybook.html"><img src="shots/ex-rainy-day-book.jpg" width="1191" height="1685" loading="lazy" alt="A children's puzzle book page in the storybook theme"><b>Rainy-day book</b><span>A cover, mazes of every shape, a solutions section.</span></a>
+        <a href="examples/night-shift-blueprint.html"><img src="shots/ex-night-shift.jpg" width="1191" height="1685" loading="lazy" alt="A blueprint-style page with one large expert maze"><b>Night shift</b><span>Expert mazes, one to a page.</span></a>
+        <a href="examples/pixel-quest-arcade.html"><img src="shots/ex-pixel-quest.jpg" width="1191" height="1686" loading="lazy" alt="An arcade-style page with neon mazes"><b>Pixel quest</b><span>Neon mazes for screens and teens.</span></a>
+        <a href="examples/weekend-arabic-tomato.html"><img src="shots/ex-weekend-arabic.jpg" width="1191" height="1686" loading="lazy" alt="A maze page with Arabic labels, set right to left"><b>Weekend, in Arabic</b><span>Right-to-left labels, translated by the file.</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <h2 id="install-title">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/maze-md
+/plugin install maze-md@maze-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/maze-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/maze-md render mazes.json --out mazes.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. PDF export needs Playwright; printing from the browser does not.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">maze</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/maze-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

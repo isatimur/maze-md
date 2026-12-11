@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>maze</title>
+  <rect x="4" y="4" width="56" height="56" rx="12" fill="#e8281e"/>
+  <path d="M14 50V14h36v30H26V26h14v10" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

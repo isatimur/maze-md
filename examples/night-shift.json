@@ -1,0 +1,16 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/maze-md/main/schema/maze-md.schema.json",
+  "title": "Sheet 07: the long way out",
+  "subtitle": "Halden Drafting Office · night-shift puzzle",
+  "footer": "Drawn from a seed, checked as a graph · halden.example.com",
+  "theme": "blueprint",
+  "paper": "a4",
+  "layout": 1,
+  "solutions": "end",
+  "labels": { "start": "In", "finish": "Out" },
+  "mazes": [
+    { "shape": "rectangle", "difficulty": "expert", "seed": 7001, "columns": 40, "rows": 44, "title": "Plan A: the floor plate" },
+    { "shape": "circle", "difficulty": "expert", "seed": 7002, "title": "Plan B: the rotunda", "finish": "Core" },
+    { "shape": "hexagon", "difficulty": "hard", "seed": 7003, "title": "Plan C: the cooling grid" }
+  ]
+}

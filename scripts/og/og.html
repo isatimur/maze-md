@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Maze social preview</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;800&display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background: #fff; color: #16120f; font-family: "Poppins", system-ui, sans-serif; position: relative; }
+  .wave { position: absolute; left: -200px; right: -200px; bottom: -330px; height: 460px; background: linear-gradient(100deg, #e12418, #f6483a); border-radius: 50% 50% 0 0 / 100% 100% 0 0; transform: rotate(-5deg); }
+  .copy { position: absolute; left: 70px; top: 0; bottom: 0; width: 640px; display: flex; flex-direction: column; justify-content: center; gap: 14px; }
+  h1 { font-weight: 800; font-size: 176px; line-height: .95; letter-spacing: -.065em; color: #d9261a; }
+  p { font-weight: 600; font-size: 38px; line-height: 1.2; max-width: 600px; }
+  .tags { font: 600 20px/1 system-ui, sans-serif; display: flex; gap: 14px; margin-top: 6px; }
+  .tags span { border: 2px solid #d9261a; color: #d9261a; padding: 8px 12px; border-radius: 6px; background: #fff; }
+  .card { position: absolute; width: 330px; background: #fbfaf7; box-shadow: 0 2px 4px rgba(0,0,0,.1), 0 26px 44px -10px rgba(60,10,0,.4); }
+  .a { right: 300px; top: 50px; transform: rotate(-4deg); }
+  .b { right: 60px; top: 120px; transform: rotate(4deg); }
+</style>
+</head>
+<body>
+  <div class="wave"></div>
+  <div class="copy">
+    <h1>maze</h1>
+    <p>Ask for mazes, get printable puzzle pages with their solutions.</p>
+    <div class="tags"><span>agent skill</span><span>zero-dep CLI</span><span>MIT</span></div>
+  </div>
+  <img class="card a" src="../../site/shots/card-heart.png" alt="">
+  <img class="card b" src="../../site/shots/card-circle.png" alt="">
+</body>
+</html>

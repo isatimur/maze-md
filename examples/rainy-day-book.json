@@ -1,0 +1,41 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/maze-md/main/schema/maze-md.schema.json",
+  "title": "The Rainy Day Maze Book",
+  "subtitle": "Twelve mazes for wet afternoons",
+  "footer": "Puddle Lane Press · puddlelane.example.com",
+  "theme": "storybook",
+  "paper": "a4",
+  "cover": true,
+  "layout": 4,
+  "solutions": "end",
+  "labels": { "start": "Go!", "finish": "Home" },
+  "mazes": [
+    { "shape": "circle", "difficulty": "easy", "seed": "pond", "title": "The round pond" },
+    { "shape": "heart", "difficulty": "easy", "seed": "biscuit", "title": "The biscuit tin" },
+    { "shape": "star", "difficulty": "easy", "seed": "night", "title": "First star out" },
+    { "shape": "hexagon", "difficulty": "easy", "seed": "bees", "title": "The beehive" },
+    { "shape": "rectangle", "difficulty": "easy", "seed": "garden", "title": "The back garden" },
+    { "shape": "circle", "difficulty": "medium", "seed": "puddle", "title": "The big puddle" },
+    {
+      "shape": "mask",
+      "difficulty": "medium",
+      "seed": "boat",
+      "title": "The paper boat",
+      "mask": [
+        "....S.....",
+        "....##....",
+        "....###...",
+        "....####..",
+        "....#.....",
+        "##########",
+        ".########.",
+        "..######F."
+      ]
+    },
+    { "shape": "heart", "difficulty": "medium", "seed": "jam", "title": "Jam tart" },
+    { "shape": "hexagon", "difficulty": "medium", "seed": "snow", "title": "The snowflake" },
+    { "shape": "star", "difficulty": "medium", "seed": "wish", "title": "Make a wish" },
+    { "shape": "rectangle", "difficulty": "medium", "seed": "attic", "title": "The attic" },
+    { "shape": "circle", "difficulty": "hard", "seed": "moon", "title": "All the way to the moon" }
+  ]
+}

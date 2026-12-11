@@ -1,0 +1,12 @@
+{
+  "title": "Maze Puzzle",
+  "theme": "tomato",
+  "paper": "a4",
+  "layout": 1,
+  "solutions": "end",
+  "mazes": [
+    { "shape": "rectangle", "difficulty": "medium", "seed": 4, "title": "Maze Puzzle" },
+    { "shape": "circle", "difficulty": "medium", "seed": 9, "title": "Circular Maze" },
+    { "shape": "heart", "difficulty": "medium", "seed": 3, "title": "Heart Maze" }
+  ]
+}

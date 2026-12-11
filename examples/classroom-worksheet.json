@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/maze-md/main/schema/maze-md.schema.json",
+  "title": "The Friday Maze Challenge",
+  "subtitle": "Marlow Green Primary · Class 4B",
+  "footer": "Set by Ms Okafor · marlowgreen.example.com",
+  "fields": ["Name", "Date"],
+  "theme": "gazette",
+  "paper": "a4",
+  "layout": 2,
+  "solutions": "end",
+  "mazes": [
+    { "shape": "hexagon", "difficulty": "medium", "seed": 41, "title": "Warm-up: the honeycomb" },
+    { "shape": "star", "difficulty": "hard", "seed": 42, "title": "Main event: the star" }
+  ]
+}

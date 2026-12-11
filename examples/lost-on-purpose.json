@@ -1,0 +1,14 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/maze-md/main/schema/maze-md.schema.json",
+  "title": "maze-md",
+  "subtitle": "Printable mazes with solutions",
+  "theme": "tomato",
+  "paper": "a4",
+  "orientation": "landscape",
+  "layout": 2,
+  "solutions": "page",
+  "mazes": [
+    { "shape": "circle", "difficulty": "easy", "seed": 12 },
+    { "shape": "heart", "difficulty": "easy", "seed": 5 }
+  ]
+}
